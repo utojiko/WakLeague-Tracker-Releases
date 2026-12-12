@@ -227,3 +227,36 @@ soit, et tes réglages sont conservés.
 
 Le redémarrage attend la fin de ton combat, de ta file ou de ton match WakLeague. Si tu fermes simplement le Tracker,
 la mise à jour s'installe pour le lancement suivant.
+
+## Données et confidentialité
+
+Le Tracker n'envoie **jamais tes combats** : dégâts, soins, sorts, équipes et historique restent sur ton PC.
+Ce qui sort de ton PC :
+
+- **Vérification des mises à jour**, sur GitHub, au démarrage.
+- **WakLeague**, seulement si tu te connectes avec Discord : file d'attente, choix des personnages, résultat de tes
+  matchs, profil et classement.
+- **Suggestions et bugs**, seulement quand tu en écris un depuis le Tracker.
+- **Statistiques d'utilisation anonymes**, décrites ci-dessous.
+
+### Statistiques d'utilisation anonymes
+
+Pour savoir ce qui sert vraiment et où concentrer le travail, le Tracker envoie toutes les 5 minutes de simples
+**compteurs** au serveur WakLeague, du genre « +1 lancement », « +2 visites de la page Builder ». Chaque envoi
+contient aussi la version du Tracker et le système (Windows, macOS ou Linux). Ce qui est compté :
+
+- les lancements du Tracker ;
+- les pages ouvertes ;
+- les builds calculés par le Builder, et les exports vers Zenith ;
+- les mises à jour installées (ancienne et nouvelle version) ;
+- les combats terminés, par type : PvM, PvP ou WakLeague ;
+- les premières fois sur ce PC : premier lancement, premier `wakfu.log` trouvé, premier combat lu.
+
+Ce qui **n'est jamais envoyé** : ton pseudo, ton compte Discord, un identifiant de ton PC ou de ton installation,
+le contenu de tes combats, tes builds.
+
+Le serveur n'enregistre que des **totaux par jour**, tous joueurs confondus. Ton adresse IP n'est pas enregistrée
+avec ces compteurs. Ils ne sont ni vendus ni partagés : ils servent seulement à améliorer le Tracker.
+
+Pour couper : **Réglages › À propos › Statistiques d'utilisation anonymes**. Plus rien ne part à partir de ce
+moment, pas même les compteurs en attente.
